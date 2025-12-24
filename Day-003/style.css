@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #1c1c1c;
+}
+.container {
+    border: 5px solid black;
+    width: 600px;
+}
+.inno{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    justify-content: center;
+}
+.name {
+    font-size: 26px;
+    font-family: "Sekuya", system-ui;
+}
+.heading {
+    text-align: center;
+}
+.welcome {
+    text-align: center;
+}
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+

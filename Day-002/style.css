@@ -1,0 +1,22 @@
+.container {
+    border: 5px solid black;
+    width: 180px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    gap: 5px;
+}
+.Item {
+    color: orange;
+    padding: 10px;
+}
+.img {
+    padding: 15px;
+}
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
